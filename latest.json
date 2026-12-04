@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-rc3",
-  "published_at": "2026-12-04T01:03:34+00:00",
+  "version": "0.1.0-rc4",
+  "published_at": "2026-12-04T02:24:42+00:00",
   "page": "https://github.com/mgodoyr/piap-releases/releases",
   "assets": [
     {
@@ -8,9 +8,9 @@
       "arch": "x64",
       "kind": "zip con piap.exe",
       "name": "piap-Windows-x64.zip",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap-Windows-x64.zip",
-      "size": 52986747,
-      "sha256": "be604157fc862b39900897cee7cace3b2baaec8e501b0287a21b45cb373e48f1",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap-Windows-x64.zip",
+      "size": 53010261,
+      "sha256": "2dc09514d55bf6c13c6edd3a184b5a774d9bebd2c72e21fd306dde13c6ab8a51",
       "signed": false
     },
     {
@@ -18,9 +18,9 @@
       "arch": "arm64",
       "kind": "zip con piap.exe",
       "name": "piap-Windows-arm64.zip",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap-Windows-arm64.zip",
-      "size": 51975869,
-      "sha256": "ec134e9ae8c7672206a96ab5ee707e4f7a38b33bded47909bf0865e2b7ac6577",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap-Windows-arm64.zip",
+      "size": 51995588,
+      "sha256": "04b2dd04d15e0bd91d9487a3443d6593c7b2b81d1414875c12e21364e9238a62",
       "signed": false
     },
     {
@@ -28,9 +28,9 @@
       "arch": "arm64",
       "kind": "app .zip (Apple Silicon)",
       "name": "piap-macOS-arm64.zip",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap-macOS-arm64.zip",
-      "size": 51844034,
-      "sha256": "956bcabd78cfdfbf9fc4de846b9fae34336b7652d48f2d7748fbd15ae8125d43",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap-macOS-arm64.zip",
+      "size": 51866716,
+      "sha256": "92b813450f2517a1476f6d0a772af21b3e16fd6e8bf06e8d105ceba487345e2a",
       "signed": false
     },
     {
@@ -38,9 +38,9 @@
       "arch": "x64",
       "kind": "app .zip (Intel)",
       "name": "piap-macOS-intel.zip",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap-macOS-intel.zip",
-      "size": 57031045,
-      "sha256": "00635432a7cb1d5306584c2c749e75a6e49d898477ba511475dac28aa7313fe1",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap-macOS-intel.zip",
+      "size": 57058735,
+      "sha256": "c71f582bf1abca6e6651a7405e791435d965c043565a0f9eef8b3b56b77d1d93",
       "signed": false
     },
     {
@@ -48,9 +48,9 @@
       "arch": "x64",
       "kind": "AppImage (requiere WebKitGTK 4.1)",
       "name": "piap.AppImage",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap.AppImage",
-      "size": 59226616,
-      "sha256": "aacd205921f057ab0d07c0882a1336e19e3661a6d186301ee2f651979c98e96f",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap.AppImage",
+      "size": 59251192,
+      "sha256": "4fb79a234531daaaa84d7bea37e01b2dd1777310a0e285f4625a09159c7ea7a3",
       "signed": false
     },
     {
@@ -58,9 +58,9 @@
       "arch": "x64",
       "kind": "paquete .deb (Debian/Ubuntu)",
       "name": "piap_amd64.deb",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap_amd64.deb",
-      "size": 51042488,
-      "sha256": "e61418699b2c7c550813c67ee07a4868c8cb4b29f7a478656d52677ed359c060",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap_amd64.deb",
+      "size": 51066384,
+      "sha256": "8f586be4093dc1071c927593ff5fda162bb086ad7e60b28fa850cfeedbe6b710",
       "signed": false
     },
     {
@@ -68,9 +68,9 @@
       "arch": "x64",
       "kind": "paquete .rpm (Fedora/RHEL/openSUSE)",
       "name": "piap.x86_64.rpm",
-      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc3/piap.x86_64.rpm",
-      "size": 61572713,
-      "sha256": "20316a2ae57baf912d6f105e4fab166038c1177403675989b33a9673ebe41c1f",
+      "url": "https://github.com/mgodoyr/piap-releases/releases/download/v0.1.0-rc4/piap.x86_64.rpm",
+      "size": 61595808,
+      "sha256": "1941209d7f78fc087dac5d0af6ef6c78228cb9d7ed9626f8f94b9495ad706bcf",
       "signed": false
     }
   ]
