@@ -23,8 +23,8 @@ atiende pedidos de otras personas con la capacidad de tu ordenador (viene apagad
 
 - **Permisos:** internet para hablar con la red; el llavero del sistema para guardar tus claves (piap no las envía a
   sus servidores); una carpeta propia para su configuración. No necesita permisos de administrador para funcionar, no
-  se inicia sola y no modifica otros programas. Junto al programa van dos componentes de código abierto que usa el nodo
-  de la red: `peer` (Hyperledger Fabric) y `cloudflared` (Cloudflare).
+  se inicia sola y no modifica otros programas. Junto al programa van los componentes de código
+  abierto que usa para conectarse a la red.
 - **Avisos del sistema:** mientras una versión diga "sin firmar" en sus notas, Windows puede mostrar SmartScreen
   ("Más información" y "Ejecutar de todas formas") y macOS puede decir que no puede comprobar al desarrollador (clic
   derecho sobre piap, "Abrir"). El aviso se debe a la falta de firma, no a que se haya encontrado algo malo. Las

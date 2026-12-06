@@ -23,8 +23,8 @@ atiende pedidos de otras personas con la capacidad de tu ordenador (viene apagad
 
 - **Permisos:** internet para hablar con la red; el llavero del sistema para guardar tus claves (piap no las envía a
   sus servidores); una carpeta propia para su configuración. No necesita permisos de administrador para funcionar, no
-  se inicia sola y no modifica otros programas. Junto al programa van dos componentes de código abierto que usa el nodo
-  de la red: `peer` (Hyperledger Fabric) y `cloudflared` (Cloudflare).
+  se inicia sola y no modifica otros programas. Junto al programa van los componentes de código
+  abierto que usa para conectarse a la red.
 - **Avisos del sistema:** mientras una versión diga "sin firmar" en sus notas, Windows puede mostrar SmartScreen
   ("Más información" y "Ejecutar de todas formas") y macOS puede decir que no puede comprobar al desarrollador (clic
   derecho sobre piap, "Abrir"). El aviso se debe a la falta de firma, no a que se haya encontrado algo malo. Las
@@ -38,8 +38,8 @@ it also serves other people's requests with your computer's capacity (off by def
 
 - **Permissions:** internet to talk to the network; the system keychain to store your keys (piap does not send them to
   its servers); its own folder for its settings. It does not need administrator rights to run, does not start on its
-  own and does not modify other programs. Two open source components used by the network node ship with it: `peer`
-  (Hyperledger Fabric) and `cloudflared` (Cloudflare).
+  own and does not modify other programs. The open source components it uses to connect to
+  the network ship with it.
 - **System warnings:** while a version says "unsigned" in its notes, Windows may show SmartScreen ("More info", "Run
   anyway") and macOS may say it cannot check the developer (right-click piap, "Open"). The warning is about the missing
   signature, not about anything harmful being found. Signed versions carry the PRAGMATICO SpA signature (Authenticode
@@ -53,8 +53,8 @@ pedidos de outras pessoas com a capacidade do seu computador (vem desligado).
 
 - **Permissões:** internet para falar com a rede; o chaveiro do sistema para guardar suas chaves (o piap não as envia
   para os servidores dele); uma pasta própria para as configurações. Não precisa de permissões de administrador para
-  funcionar, não inicia sozinho e não modifica outros programas. Junto ao programa vão dois componentes de código
-  aberto usados pelo nó da rede: `peer` (Hyperledger Fabric) e `cloudflared` (Cloudflare).
+  funcionar, não inicia sozinho e não modifica outros programas. Junto ao programa vão os componentes de código
+  aberto que ele usa para se conectar à rede.
 - **Avisos do sistema:** enquanto uma versão disser "sem assinatura" nas notas, o Windows pode mostrar o SmartScreen
   ("Mais informações", "Executar assim mesmo") e o macOS pode dizer que não consegue verificar o desenvolvedor (botão
   direito no piap, "Abrir"). O aviso se deve à falta de assinatura, não a algo nocivo encontrado. As versões assinadas
