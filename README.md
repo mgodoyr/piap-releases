@@ -1,3 +1,5 @@
+[Español](README.es.md) | [English](README.md) | [Português](README.pt.md)
+
 # piap desktop
 
 Releases of the **piap** desktop app, published by PRAGMATICO SpA. This repository only holds release notes and the
